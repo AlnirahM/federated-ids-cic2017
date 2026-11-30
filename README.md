@@ -52,13 +52,16 @@ FedAvg: 15 rounds x 1 local epoch; centralized/local: 5 epochs.
 Attacks: label flipping and model-update poisoning. The attacker is Operator C in the main experiments; Operator A is used in a supplementary experiment (`results/attacker_A.csv`).
 
 ## Folder layout
-01_data_preparation.ipynb       # Download check, cleaning, labelling (CIC-IDS2017)
-02_split_operators.ipynb        # Stratified test set + non-IID split into operators A/B/C
-03_baselines.ipynb              # Centralized, local, FedAvg, attacks, median defence
-04_report_tables_figures.ipynb  # Regenerates summary tables and the defence figure from results/
+
+```
+01_data_preparation.ipynb       # download check, cleaning, labelling (CIC-IDS2017)
+02_split_operators.ipynb        # stratified test set + non-IID split into operators A/B/C
+03_baselines.ipynb              # centralized, local, FedAvg, attacks, median defence
+04_report_tables_figures.ipynb  # regenerates summary tables and the defence figure
 results/                        # CSV tables and figures produced by the notebooks
-data/                           # Created locally (ignored by git)
-requirements.txt                # Package versions
+data/                           # created locally (ignored by git)
+requirements.txt                # pinned package versions
+```
 
 ## Limitations
 
