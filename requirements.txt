@@ -1,0 +1,9 @@
+# Core packages used (run "pip freeze" in your Anaconda environment and
+# replace this list with exact versions before submission)
+numpy
+pandas
+scikit-learn
+matplotlib
+pyarrow
+torch
+jupyter
