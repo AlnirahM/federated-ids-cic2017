@@ -1,9 +1,9 @@
-# Core packages used (run "pip freeze" in your Anaconda environment and
-# replace this list with exact versions before submission)
+# Packages used for the experiments (versions from pip list in the Anaconda base environment, Python 3.13.5)
+torch==2.9.0
 numpy==2.1.3
 pandas==2.2.3
 scikit-learn==1.6.1
 matplotlib==3.10.0
 pyarrow==19.0.0
-torch==2.9.0
-jupyter
+scipy==1.15.3
+jupyterlab==4.3.4
